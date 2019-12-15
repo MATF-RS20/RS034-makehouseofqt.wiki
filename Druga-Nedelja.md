@@ -1,0 +1,2 @@
+* Crta se jedan poligon. Klikom na dugme _Zavrsi nacrt_ poligon se zatvara. Klikom na dugme _Obrisi trenutno nacrtano_ brise se sve sto je nacrtano do tada.
+* Sledece nedelje treba da se iscrta niz takvih poligona kako bi se napravio sprat (poligoni ce predstavljati prostorije).
