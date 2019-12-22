@@ -1,0 +1,2 @@
+Omoguceno je kreiranje niza poligona koji ce predstavljati prostorije. Klik na taster _**w**_ omogucava se korisniku da iscrta liniju na zidu gde zeli da se nadje prozor, a taster _**d**_ omogucava isto iscrtavanje za vrata. Svako od ovih crtanja se zavrsava klikom na dugme _**Zavrsi nacrt**_.
+Dodato je da ukoliko korisnik pokrene crtanje i predomisli se, zapocet poligon moze ukloniti klikom na dugme _**Obrisi trenutno nacrtano**_.
