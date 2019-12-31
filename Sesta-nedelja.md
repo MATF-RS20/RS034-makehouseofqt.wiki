@@ -1,0 +1,2 @@
+Dodat je 3D prikaz. Kada korisnik iscrta 2D model prostorije, klikom na dugme **3D prikaz zidova** otvara se novi prozor sa 3D prikazom te prostorije.
+Zidovi su inicijalno beli. U 3D prikazu, kada korisnik dvoklikne na model prostorije, prikazuje mu se Color Dialog preko kog moze da izabere drugu boju zidova. Ako postoji vise prostorija, odabir boje ce promeniti boju zidova svih prostorija.
